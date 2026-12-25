@@ -1,0 +1,10 @@
+# Known-good versions (Python 3.12, CPU-only, Dec 2026).
+# torch/torchaudio: install the CPU build, e.g.
+#   pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+chatterbox-tts==0.1.7
+torch==2.6.0
+torchaudio==2.6.0
+transformers==5.2.0
+diffusers==0.29.0
+numpy==1.26.4
+librosa==0.11.0
