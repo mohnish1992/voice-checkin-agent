@@ -1,0 +1,2 @@
+# Web UI only (app.py). Core pipeline deps live in requirements.txt.
+gradio==6.8.0

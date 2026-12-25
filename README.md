@@ -121,6 +121,26 @@ limitations).
 To run the full agent, schedule the prompts in [`prompts/`](prompts/)
 with your favourite cron + LLM setup, three times a day.
 
+## Web UI (live demo interface)
+
+Prefer buttons over flags? [`app.py`](app.py) is a small
+[Gradio](https://www.gradio.app/) interface over the same pipeline:
+pick a preset check-in line (morning / afternoon / evening) or type
+your own, record your voice sample right in the browser (or upload one), and generate.
+
+```bash
+.venv/bin/pip install -r requirements-ui.txt
+.venv/bin/python app.py   # then open http://127.0.0.1:7860
+```
+
+<!-- Screenshot: add docs/ui-screenshot.png and link it here. -->
+
+The model loads once and stays in memory, so repeat generations skip
+the load time — but synthesis itself is still CPU-slow (~5-8 minutes
+per 15 s note, see measured numbers above). The UI shows progress and
+says so honestly; it is a demo surface, not a live conversation. Your
+reference sample is processed only on your machine and never uploaded.
+
 ## Roadmap
 
 - **Fast pipeline experiment:** Kokoro-82M Hindi TTS (Apache-2.0, ONNX,
