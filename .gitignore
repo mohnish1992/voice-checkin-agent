@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded model weights (~3 GB, fetched automatically on first run)
+models/
+
+# NEVER commit voice samples or generated audio.
+# Your reference clip is your biometric data — keep it local.
+reference/*
+!reference/README.md
+*.wav
+*.mp3
+*.m4a
+*.ogg
+out/
+
+# Secrets / local config
+.env
+*.key
